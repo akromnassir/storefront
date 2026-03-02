@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Page</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2c3e50;
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px 40px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+            max-width: 600px;
+            margin: 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: -1px;
+            
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin-left: 10px;
+        }
+
+        .subtitle {
+            margin-top: 20px;
+            font-size: 1.3rem;
+            color: #7f8c8d;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2.8rem; }
+            .container { padding: 40px 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        {% if name %}
+            <h1>Hello{{ name|capfirst }}<span class="emoji">👋</span></h1>
+            <p class="subtitle">Welcome, {{ name|capfirst }}!</p>
+        {% else %}
+            <h1>Hello World <span class="emoji">🌍</span></h1>
+            <p class="subtitle">This is your first Django page!</p>
+        {% endif %}
+    </div>
+
+</body>
+</html>

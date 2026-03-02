@@ -1,0 +1,17 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\ainas\\.virtualenvs\\storefront-EvEppGlo\\Scripts\\python.exe",
+
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "path": "PowerShell",
+            "args": [
+                "-NoExit",
+                "-Command",
+                "pipenv shell"
+            ]
+        }
+    }
+}
